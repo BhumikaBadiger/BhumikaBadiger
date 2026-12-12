@@ -1,12 +1,12 @@
 # Hi, I'm Bhumika Badiger 👋
 
-### DevOps Engineer | Cloud Infrastructure | Site Reliability Engineering
+### Aspiring DevOps Engineer | Cloud Infrastructure | Site Reliability Engineering
 
-Building, automating, deploying and monitoring reliable systems.
+Building, automating and monitoring reliable systems through hands-on engineering projects.
 
-I'm an aspiring DevOps and Cloud Engineer passionate about infrastructure automation, CI/CD pipelines, containerization, cloud technologies and system reliability.
+I'm passionate about cloud infrastructure, CI/CD automation, containerization, infrastructure as code and system reliability. I enjoy learning by building projects, troubleshooting real-world problems and documenting what I learn.
 
-Currently gaining hands-on experience through DevOps projects, troubleshooting labs and a 45-day DevOps internship.
+Currently pursuing hands-on DevOps experience through technical projects, practical labs and a 45-day DevOps internship.
 
 [LinkedIn](https://www.linkedin.com/in/bhumika-badiger-43bb40309/) • [GitHub](https://github.com/BhumikaBadiger)
 
@@ -14,54 +14,71 @@ Currently gaining hands-on experience through DevOps projects, troubleshooting l
 
 ## 👩‍💻 About Me
 
-- 🚀 Exploring the world of DevOps, Cloud Engineering and SRE.
-- ☁️ Working with AWS, Docker, Kubernetes and Terraform.
+- ☁️ Exploring cloud infrastructure and AWS services.
 - ⚙️ Building CI/CD pipelines using GitHub Actions.
-- 📊 Learning monitoring and observability with Prometheus and Grafana.
+- 🐳 Working with Docker and Kubernetes.
+- 🏗️ Practicing Infrastructure as Code using Terraform.
+- 📊 Exploring monitoring and observability with Prometheus and Grafana.
 - 🐍 Using Python and Bash for scripting and automation.
-- 🔧 Practicing real-world Linux, networking and infrastructure troubleshooting.
-- 📚 Documenting my daily learning, projects and technical challenges.
+- 🐧 Practicing Linux administration, networking and troubleshooting.
+- 📚 Documenting projects, technical challenges and solutions.
 
-## 🔥 What I'm Building
+## 🚀 What I'm Working On
 
-- **CloudPulse** – Website uptime and performance monitoring platform using Flask, PostgreSQL and monitoring technologies.
-- **DevOps Internship Projects** – Hands-on projects covering CI/CD, Docker, GitHub Actions and deployment automation.
-- **Flask REST API** – Containerized REST API with automated testing and AWS deployment.
-- **DevOps Troubleshooting Labs** – Practical Linux, Kubernetes and security troubleshooting exercises.
+- **CloudPulse:** Building a website uptime and performance monitoring platform using Flask and PostgreSQL.
+- **DevOps Internship:** Developing practical projects involving Node.js, Docker, GitHub Actions and CI/CD automation.
+- **Cloud Deployment:** Building and deploying containerized REST APIs using AWS.
+- **Troubleshooting Labs:** Solving practical Linux, Kubernetes and cloud-native infrastructure challenges.
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-**Cloud & Infrastructure**
-- AWS, EC2, S3, IAM, VPC
-
-**Containers & Orchestration**
-- Docker, Kubernetes, Helm
-
-**CI/CD & Automation**
-- GitHub Actions, Jenkins
-
-**Infrastructure as Code**
-- Terraform
-
-**Monitoring & Observability**
-- Prometheus, Grafana
-
-**Programming & Scripting**
-- Python, Bash, JavaScript, SQL
-
-**Operating Systems & Tools**
-- Linux, Git, GitHub, VS Code
+| Category | Technologies |
+|---|---|
+| Cloud | AWS (EC2, S3, IAM, VPC) |
+| Containers | Docker, Kubernetes |
+| CI/CD | GitHub Actions, Jenkins (learning) |
+| Infrastructure as Code | Terraform |
+| Monitoring | Prometheus, Grafana |
+| Programming | Python, Bash, JavaScript |
+| Database | PostgreSQL, SQLite, SQL |
+| Operating Systems | Linux, Windows |
+| Version Control | Git, GitHub |
 
 ## 📂 Featured Projects
 
 ### ☁️ Cloud & DevOps
 
-| Project | Description |
-|---|---|
-| [CloudPulse](https://github.com/BhumikaBadiger/cloudpulse) | Website uptime and performance monitoring platform |
-| [Flask REST API](https://github.com/BhumikaBadiger/flask-api-sqlite) | REST API with automated testing, Docker and AWS deployment |
-| [Node.js CI/CD](https://github.com/BhumikaBadiger/nodejs-demo-app) | Node.js application with Docker and GitHub Actions |
-| [DevOps Troubleshooting Labs](https://github.com/BhumikaBadiger/devops-troubleshooting-labs) | Hands-on DevOps troubleshooting exercises |
+**1. CloudPulse – Website Monitoring Platform**
+
+A monitoring platform designed to track website availability, response times and historical check results.
+
+Tech: Python, Flask, PostgreSQL, Docker
+
+[View Repository](https://github.com/BhumikaBadiger/cloudpulse)
+
+**2. Flask REST API – Task Management**
+
+A REST API supporting CRUD operations, input validation and automated testing, with containerization and AWS deployment.
+
+Tech: Python, Flask, SQLite, Docker, AWS, GitHub Actions
+
+[View Repository](https://github.com/BhumikaBadiger/flask-api-sqlite)
+
+**3. Node.js CI/CD Pipeline**
+
+A Node.js Express application with automated testing and Docker-based CI/CD using GitHub Actions.
+
+Tech: Node.js, Express, Jest, Supertest, Docker, GitHub Actions
+
+[View Repository](https://github.com/BhumikaBadiger/nodejs-demo-app)
+
+**4. DevOps Troubleshooting Labs**
+
+Hands-on Linux and cloud-native troubleshooting exercises, including permissions, security and Kubernetes-related challenges.
+
+[View Repository](https://github.com/BhumikaBadiger/devops-troubleshooting-labs)
+
+---
 
 ## 🎯 Current Learning Focus
 
@@ -74,7 +91,7 @@ Currently gaining hands-on experience through DevOps projects, troubleshooting l
 - Site Reliability Engineering
 - System Design and Production Troubleshooting
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BhumikaBadiger&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -82,9 +99,11 @@ Currently gaining hands-on experience through DevOps projects, troubleshooting l
 
 ---
 
-### 💡 My Philosophy
+## 💡 My Engineering Philosophy
 
 **Learn by building. Break things. Troubleshoot. Document. Improve.**
 
-I'm always open to learning, collaborating and building meaningful engineering projects.
+I believe the best way to understand technology is by working with it, solving problems and continuously improving.
+
+Always open to learning, collaborating and building meaningful engineering projects.
 
