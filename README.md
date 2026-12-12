@@ -1,21 +1,90 @@
+# Hi, I'm Bhumika Badiger 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/bhumika-badiger-43bb40309/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhumikarb369@gmail.com) 
+### DevOps Engineer | Cloud Infrastructure | Site Reliability Engineering
 
-# 💻 Tech Stack:
-![Elm](https://img.shields.io/badge/Elm-60B5CC?style=for-the-badge&logo=elm&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=BhumikaBadiger&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=BhumikaBadiger&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=BhumikaBadiger&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Building, automating, deploying and monitoring reliable systems.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I'm an aspiring DevOps and Cloud Engineer passionate about infrastructure automation, CI/CD pipelines, containerization, cloud technologies and system reliability.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=BhumikaBadiger&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Currently gaining hands-on experience through DevOps projects, troubleshooting labs and a 45-day DevOps internship.
+
+[LinkedIn](https://www.linkedin.com/in/bhumika-badiger-43bb40309/) • [GitHub](https://github.com/BhumikaBadiger)
 
 ---
-[![](https://komarev.com/ghpvc/?username=BhumikaBadiger&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👩‍💻 About Me
+
+- 🚀 Exploring the world of DevOps, Cloud Engineering and SRE.
+- ☁️ Working with AWS, Docker, Kubernetes and Terraform.
+- ⚙️ Building CI/CD pipelines using GitHub Actions.
+- 📊 Learning monitoring and observability with Prometheus and Grafana.
+- 🐍 Using Python and Bash for scripting and automation.
+- 🔧 Practicing real-world Linux, networking and infrastructure troubleshooting.
+- 📚 Documenting my daily learning, projects and technical challenges.
+
+## 🔥 What I'm Building
+
+- **CloudPulse** – Website uptime and performance monitoring platform using Flask, PostgreSQL and monitoring technologies.
+- **DevOps Internship Projects** – Hands-on projects covering CI/CD, Docker, GitHub Actions and deployment automation.
+- **Flask REST API** – Containerized REST API with automated testing and AWS deployment.
+- **DevOps Troubleshooting Labs** – Practical Linux, Kubernetes and security troubleshooting exercises.
+
+## 🛠️ Tech Stack
+
+**Cloud & Infrastructure**
+- AWS, EC2, S3, IAM, VPC
+
+**Containers & Orchestration**
+- Docker, Kubernetes, Helm
+
+**CI/CD & Automation**
+- GitHub Actions, Jenkins
+
+**Infrastructure as Code**
+- Terraform
+
+**Monitoring & Observability**
+- Prometheus, Grafana
+
+**Programming & Scripting**
+- Python, Bash, JavaScript, SQL
+
+**Operating Systems & Tools**
+- Linux, Git, GitHub, VS Code
+
+## 📂 Featured Projects
+
+### ☁️ Cloud & DevOps
+
+| Project | Description |
+|---|---|
+| [CloudPulse](https://github.com/BhumikaBadiger/cloudpulse) | Website uptime and performance monitoring platform |
+| [Flask REST API](https://github.com/BhumikaBadiger/flask-api-sqlite) | REST API with automated testing, Docker and AWS deployment |
+| [Node.js CI/CD](https://github.com/BhumikaBadiger/nodejs-demo-app) | Node.js application with Docker and GitHub Actions |
+| [DevOps Troubleshooting Labs](https://github.com/BhumikaBadiger/devops-troubleshooting-labs) | Hands-on DevOps troubleshooting exercises |
+
+## 🎯 Current Learning Focus
+
+- Linux Administration and Networking
+- AWS Cloud Infrastructure
+- Docker and Kubernetes
+- CI/CD Pipeline Automation
+- Terraform and Infrastructure as Code
+- Prometheus and Grafana
+- Site Reliability Engineering
+- System Design and Production Troubleshooting
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BhumikaBadiger&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BhumikaBadiger&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 💡 My Philosophy
+
+**Learn by building. Break things. Troubleshoot. Document. Improve.**
+
+I'm always open to learning, collaborating and building meaningful engineering projects.
+
